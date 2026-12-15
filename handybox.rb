@@ -5,7 +5,7 @@
 class Handybox < Formula
   desc "Connect a Linux server to Handybox as your own box"
   homepage "https://handybox.cloud"
-  version "0.6.0"
+  version "0.7.0"
   license :cannot_represent
 
   PUBLIC_KEY = "RWSHAPpzFuRqT8HiJahooV0GMPeedA6SyRANSdPOHyMVAM/x6ZtEU9OT".freeze
@@ -16,52 +16,52 @@ class Handybox < Formula
   # A URL on every platform, so on a Mac depends_on :linux says Linux is required
   # instead of Homebrew failing with "formula requires at least a URL".
   on_arm do
-    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.6.0/handybox-daemon-linux-arm64"
-    sha256 "fbf28004a53a05d91b2fb2a37b2e6b1f49b7150701ec5e9bdff99de215851fc9"
+    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.7.0/handybox-daemon-linux-arm64"
+    sha256 "f3743428344772ad12205ca693ebb23dd073a06f1df83bc7d5a11795f1b3c1a7"
   end
   on_intel do
-    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.6.0/handybox-daemon-linux-amd64"
-    sha256 "0b92f7370d2d4083e05dc579a80f3cc9250f1d50d5cb3b7088218e4bba903ad3"
+    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.7.0/handybox-daemon-linux-amd64"
+    sha256 "b4795e30dc85253d1098d7b93e3350d5b30392c208c43a49357f22c85a8b3b97"
   end
 
   resource "signature-amd64" do
-    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.6.0/handybox-daemon-linux-amd64.minisig"
-    sha256 "8fd6726808a8e6827d19cba2134192bbe954ed95e3d2986910a1a679d153a12a"
+    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.7.0/handybox-daemon-linux-amd64.minisig"
+    sha256 "34cd4c4b8e7945a2f0e802d58d8bd8a28d3734bb09977a5f0ca4b4c8e47028af"
   end
 
   resource "signature-arm64" do
-    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.6.0/handybox-daemon-linux-arm64.minisig"
-    sha256 "0f2d9a26e930e748a682ca3596eeb6ed80fd19e7daac2dc79779f34a9fe27d09"
+    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.7.0/handybox-daemon-linux-arm64.minisig"
+    sha256 "e9977345a8f6dcc0f2fac041efb7c9dc034db91098191bfe8918ebd89ef2d49b"
   end
 
   resource "helper-amd64" do
-    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.6.0/handybox-daemon-helper-linux-amd64"
-    sha256 "4599765f0d9e1089e8a3867d9cee1514463a6969b530889358a4e725877551d9"
+    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.7.0/handybox-daemon-helper-linux-amd64"
+    sha256 "570f26a3ee093b3e8d29a9e4301844ae6343fd7e997424aba35320b02b07344b"
   end
 
   resource "helper-arm64" do
-    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.6.0/handybox-daemon-helper-linux-arm64"
-    sha256 "b0395343549972200bbfff5c8dde28b3d2498caacaafe0b157637f63fa5d26d8"
+    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.7.0/handybox-daemon-helper-linux-arm64"
+    sha256 "9480481bff766d926987819ab589e76555bfb317df7c753aa2ef1722fa5872da"
   end
 
   resource "helper-signature-amd64" do
-    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.6.0/handybox-daemon-helper-linux-amd64.minisig"
-    sha256 "afefad01097abda44e56da9ca15b483b60534c016e404d7aa40bd54d4cb0127e"
+    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.7.0/handybox-daemon-helper-linux-amd64.minisig"
+    sha256 "da82c2399d35e8adb0e99762388a3983f35530e39d65b6768d4abc708f096894"
   end
 
   resource "helper-signature-arm64" do
-    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.6.0/handybox-daemon-helper-linux-arm64.minisig"
-    sha256 "4b1d5aa28993a1a202305ef1095827c0a53d692a436a89ab2c2bd6dfb4a0c855"
+    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.7.0/handybox-daemon-helper-linux-arm64.minisig"
+    sha256 "333e598b41228edcd5eede9450b4f3848d608ec82b86746a42ac7e436324ba11"
   end
 
   resource "installer" do
-    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.6.0/install.sh"
-    sha256 "f1ff9665e5cbc29ccd1545273ba91707b6d228a6ea6fa6bce78e6887d9aa6b64"
+    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.7.0/install.sh"
+    sha256 "d5953ede87fe27107e39e598d1e54f1cf95d8906ba9e5deb0b84e88d656fd989"
   end
 
   resource "installer-signature" do
-    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.6.0/install.sh.minisig"
-    sha256 "5082e5f3ba7256a326d54a828f06f66cf1bf3ce11f5c21be218636daf5aba945"
+    url "https://github.com/handybox-cloud/releases/releases/download/daemon-v0.7.0/install.sh.minisig"
+    sha256 "8ce1f4af89558c318fea5b679edb7e897ff4e266a309ebbb39a22fa556c75037"
   end
 
   def install
